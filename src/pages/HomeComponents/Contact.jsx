@@ -19,8 +19,6 @@ export default function Contact() {
 
       <Link
         to="/contact"
-        target="_blank"
-        rel="noopener noreferrer"
         className="primary-button"
       >
         Contact Me

@@ -175,7 +175,7 @@ function Contact() {
 
             <div className="contact-detail">
                 <span>LOCATION</span>
-                <p>Kerala, India</p>
+                <p>Abu Dhabi, United Arab Emirates</p>
             </div>
 
             <div className="contact-detail">

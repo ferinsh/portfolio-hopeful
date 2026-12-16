@@ -12,6 +12,11 @@ export default function Skills() {
     "Git",
     "Docker",
     "AWS",
+    "YOLO26",
+    "ByteTrack",
+    "SegFormer",
+    "FastAPI",
+    "Supabase",
   ];
 
   return (
